@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187852809903",
+    "project_id": "discount-finder-3",
+    "storage_bucket": "discount-finder-3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187852809903:android:5d754eefc21f513750565a",
+        "android_client_info": {
+          "package_name": "com.example.discount_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWS7E-Hmiybu4HoTUG-kMYw7HL-TTuQro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
